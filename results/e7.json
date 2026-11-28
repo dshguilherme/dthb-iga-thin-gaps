@@ -1,0 +1,24 @@
+{
+  "rows": [
+    {
+      "gap": "1e-6h",
+      "p": 2,
+      "z_mid": 0.23,
+      "dof_branch": 414,
+      "dof_full": 552,
+      "savings_pct": 25.0,
+      "pou_err": 5.551115123125783e-16,
+      "leakage": 0.0
+    },
+    {
+      "gap": "0 (slit)",
+      "p": 2,
+      "z_mid": 0.23,
+      "dof_branch": 414,
+      "dof_full": 552,
+      "savings_pct": 25.0,
+      "pou_err": 5.551115123125783e-16,
+      "leakage": 0.0
+    }
+  ]
+}

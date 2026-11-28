@@ -1,0 +1,88 @@
+{
+  "rows": [
+    {
+      "gap_over_h": 0.3,
+      "dof_std": 70,
+      "leak_std": 0.9940103395332792,
+      "cond_std": 92272.73418389486,
+      "dof_vox": 112,
+      "leak_vox": 0.0,
+      "cond_vox": 476876.1475448357,
+      "dof_exact": 112,
+      "leak_exact": 0.0,
+      "cond_exact": 542368.6737004896
+    },
+    {
+      "gap_over_h": 0.1,
+      "dof_std": 70,
+      "leak_std": 0.9952508174454635,
+      "cond_std": 104275.54243629238,
+      "dof_vox": 70,
+      "leak_vox": 0.690593654455446,
+      "cond_vox": 102059.00075371879,
+      "dof_exact": 112,
+      "leak_exact": 0.0,
+      "cond_exact": 454409.77271742997
+    },
+    {
+      "gap_over_h": 0.01,
+      "dof_std": 70,
+      "leak_std": 0.9957260610907323,
+      "cond_std": 110133.03716572435,
+      "dof_vox": 70,
+      "leak_vox": 0.690593654455446,
+      "cond_vox": 102059.00075371879,
+      "dof_exact": 112,
+      "leak_exact": 0.0,
+      "cond_exact": 421877.2234142597
+    },
+    {
+      "gap_over_h": 0.0001,
+      "dof_std": 70,
+      "leak_std": 0.9957755657736788,
+      "cond_std": 110789.63288402432,
+      "dof_vox": 70,
+      "leak_vox": 0.690593654455446,
+      "cond_vox": 102059.00075371879,
+      "dof_exact": 112,
+      "leak_exact": 0.0,
+      "cond_exact": 418521.57177331514
+    },
+    {
+      "gap_over_h": 1e-06,
+      "dof_std": 70,
+      "leak_std": 0.9957760581523863,
+      "cond_std": 110796.20921325621,
+      "dof_vox": 70,
+      "leak_vox": 0.690593654455446,
+      "cond_vox": 102059.00075371879,
+      "dof_exact": 112,
+      "leak_exact": 0.0,
+      "cond_exact": 418488.22555103357
+    },
+    {
+      "gap_over_h": 1e-09,
+      "dof_std": 70,
+      "leak_std": 0.9957760631206667,
+      "cond_std": 110796.27557487326,
+      "dof_vox": 70,
+      "leak_vox": 0.690593654455446,
+      "cond_vox": 102059.00075371879,
+      "dof_exact": 112,
+      "leak_exact": 0.0,
+      "cond_exact": 418487.88907840184
+    },
+    {
+      "gap_over_h": 0.0,
+      "dof_std": 70,
+      "leak_std": 0.9957760631256395,
+      "cond_std": 110796.27564122267,
+      "dof_vox": 70,
+      "leak_vox": 0.690593654455446,
+      "cond_vox": 102059.00075371879,
+      "dof_exact": 112,
+      "leak_exact": 0.0,
+      "cond_exact": 418487.88874183805
+    }
+  ]
+}
